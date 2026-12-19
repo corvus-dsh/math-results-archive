@@ -1,0 +1,9 @@
+# Lake build output
+.lake/
+*.olean
+*.ilean
+build/
+
+# OS noise
+.DS_Store
+Thumbs.db
